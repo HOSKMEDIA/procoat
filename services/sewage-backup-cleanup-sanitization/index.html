@@ -271,94 +271,200 @@ They definitely deserve a thumbs up — highly recommended!<!-- -->”</blockquo
   window.__pcTopBanner = { init: init, destroy: destroy };
 })();</script><script src="/update-numbers.js" data-nscript="afterInteractive"></script><next-route-announcer style="position: absolute;"></next-route-announcer><script>
 document.addEventListener('DOMContentLoaded', function() {
+  var dryingServices = [
+    { href: '/services/structural-drying-dehumidification', label: 'Structural Drying & Dehumidification', image: '/images/image_69c21c365c7cd75eb8f59701.jpg' },
+    { href: '/services/burst-pipe-water-damage-repair', label: 'Burst Pipe Water Damage Repair', image: '/images/image_69c21ccf5c7cd75eb8fe6010.jpg' },
+    { href: '/services/ceiling-water-damage-repair', label: 'Ceiling Water Damage Repair', image: '/images/image_69b335f85c7cd75eb89b987f.jpeg' },
+    { href: '/services/wall-drywall-water-damage-repair', label: 'Wall & Drywall Water Damage Repair', image: '/images/image_69b335f95c7cd75eb89b998e.jpeg' },
+    { href: '/services/wet-carpet-flooring-removal', label: 'Wet Carpet & Flooring Removal', image: '/images/image_69c21d415c7cd75eb805360c.jpg' },
+    { href: '/services/hardwood-floor-water-damage-drying', label: 'Hardwood Floor Water Damage Drying', image: '/images/image_69b336855c7cd75eb89eec26.jpeg' },
+    { href: '/services/roof-leak-water-damage-restoration', label: 'Roof Leak Water Damage Restoration', image: '/images/image_69b336855c7cd75eb89ee9ef.jpeg' },
+    { href: '/services/crawl-space-water-damage-restoration', label: 'Crawl Space Water Damage Restoration', image: '/images/image_69c21b965c7cd75eb8f01cd8.jpg' },
+    { href: '/services/drywall-repair-after-water-damage', label: 'Drywall Repair After Water Damage', image: '/images/image_69ae36b35c7cd75eb810c7ad.webp' },
+    { href: '/services/flooring-install-after-water-damage', label: 'Flooring Install After Water Damage', image: '/images/image_69b336cd5c7cd75eb8a0a2cb.jpeg' },
+    { href: '/services/kitchen-bathroom-remodeling-services', label: 'Kitchen & Bathroom Remodeling Services', image: '/images/image_69b336855c7cd75eb89ee784.jpeg' },
+    { href: '/services/kitchen-bathroom-rebuild-after-water-damage', label: 'Kitchen & Bathroom Rebuild After Water Damage', image: '/images/image_69b336905c7cd75eb89f2714.jpeg' }
+  ];
+
+  var cleanupServices = [
+    { href: '/services/247-emergency-water-damage-restoration', label: '24/7 Emergency Water Damage Restoration', image: '/images/image_69c21b505c7cd75eb8ed8916.jpg' },
+    { href: '/services/emergency-water-extraction-pump-out', label: 'Emergency Water Extraction & Pump Out', image: '/images/image_69c21adf5c7cd75eb8e95e7f.jpg' },
+    { href: '/services/flood-damage-cleanup-services', label: 'Flood Damage Cleanup Services', image: '/images/image_69c21b185c7cd75eb8eb59e9.jpg' },
+    { href: '/services/appliance-leak-water-damage-cleanup', label: 'Appliance Leak Water Damage Cleanup', image: '/images/image_69ae36b25c7cd75eb810c17f.webp' },
+    { href: '/services/sewage-backup-cleanup-sanitization', label: 'Sewage Backup Cleanup & Sanitization', image: '/images/image_69b336855c7cd75eb89eeb5b.jpeg' },
+    { href: '/services/storm-rain-water-intrusion-cleanup', label: 'Storm & Rain Water Intrusion Cleanup', image: '/images/image_69b336855c7cd75eb89eeaeb.jpeg' },
+    { href: '/services/basement-flood-cleanup', label: 'Basement Flood Cleanup', image: '/images/image_69b336855c7cd75eb89ee9d7.jpeg' },
+    { href: '/services/water-damage-reconstruction-services', label: 'Water Damage Reconstruction Services', image: '/images/image_69ae36b25c7cd75eb810c000.webp' }
+  ];
+
+  var navLinks = [
+    { href: '/reviews', label: 'Reviews' },
+    { href: '/gallery', label: 'Gallery' },
+    { href: '/contact-us', label: 'Contact' },
+    { href: '/about-us', label: 'About Us' },
+    { href: '/projects', label: 'Projects' },
+    { href: '/blog', label: 'Blog' }
+  ];
+
   if (!document.getElementById('procoat-static-style')) {
     var style = document.createElement('style');
     style.id = 'procoat-static-style';
-    style.textContent = 'html,body{max-width:100%;overflow-x:hidden;}img,svg,video,canvas,iframe{max-width:100%;height:auto;}';
+    style.textContent = ''
+      + 'html,body{max-width:100%;overflow-x:hidden;}'
+      + 'img,svg,video,canvas,iframe{max-width:100%;height:auto;}'
+      + '#procoat-mobile-menu{position:fixed;inset:0;z-index:9999;display:none;}'
+      + '#procoat-mobile-menu .pc-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.16);}'
+      + '#procoat-mobile-menu .pc-panel{position:absolute;top:0;right:0;height:100%;width:min(370px,calc(100vw - 6px));background:#fff;box-shadow:-14px 0 40px rgba(0,0,0,.16);overflow-y:auto;transform:translateX(100%);transition:transform .28s ease;}'
+      + '#procoat-mobile-menu.is-open .pc-panel{transform:translateX(0);}'
+      + '#procoat-mobile-menu .pc-inner{padding:20px 8px 28px;}'
+      + '#procoat-mobile-menu .pc-close-row{display:flex;justify-content:flex-end;margin-bottom:12px;}'
+      + '#procoat-mobile-menu .pc-close{border:0;background:none;color:#111827;font-size:38px;line-height:1;cursor:pointer;padding:0 10px 0 0;}'
+      + '#procoat-mobile-menu .pc-accordion{border:0;background:none;width:100%;display:flex;align-items:center;justify-content:space-between;padding:16px 12px;color:#111827;font-size:17px;font-weight:700;text-align:left;cursor:pointer;}'
+      + '#procoat-mobile-menu .pc-chevron{font-size:22px;line-height:1;color:#111827;transition:transform .2s ease;}'
+      + '#procoat-mobile-menu .pc-accordion[aria-expanded="true"] .pc-chevron{transform:rotate(180deg);}'
+      + '#procoat-mobile-menu .pc-submenu{display:none;padding:0 0 6px;}'
+      + '#procoat-mobile-menu .pc-submenu.is-open{display:block;}'
+      + '#procoat-mobile-menu .pc-submenu a{display:block;padding:14px 24px;color:#111827;text-decoration:none;font-size:15px;line-height:1.55;font-weight:500;}'
+      + '#procoat-mobile-menu .pc-submenu a:hover,#procoat-mobile-menu .pc-link:hover{background:#f3efef;}'
+      + '#procoat-mobile-menu .pc-link{display:block;padding:14px 12px;color:#111827;text-decoration:none;font-size:17px;line-height:1.45;font-weight:500;}'
+      + '#procoat-mobile-menu .pc-actions{display:flex;gap:18px;flex-wrap:wrap;padding:18px 12px 4px;}'
+      + '#procoat-mobile-menu .pc-action-primary,#procoat-mobile-menu .pc-action-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;text-decoration:none;font-weight:700;font-size:16px;border:1px solid #d58d6e;}'
+      + '#procoat-mobile-menu .pc-action-primary{background:#d58d6e;color:#fff;}'
+      + '#procoat-mobile-menu .pc-action-secondary{background:#fff;color:#d58d6e;}'
+      + '#procoat-mobile-menu .pc-action-secondary svg{width:17px;height:17px;margin-right:8px;stroke:currentColor;fill:none;}'
+      + '.pc-dropdown{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:12px;padding:8px 0;min-width:290px;max-width:min(90vw,360px);z-index:100;box-shadow:0 18px 40px rgba(0,0,0,.14);}'
+      + '.pc-dropdown a{display:block;color:#111827;padding:10px 18px;text-decoration:none;font-size:13px;font-weight:600;line-height:1.4;}'
+      + '.pc-dropdown a:hover{background:#f7f1ee;color:#d58d6e;}';
     document.head.appendChild(style);
   }
 
-  var serviceMap = {};
-  document.querySelectorAll('a[href^="/services/"]').forEach(function(link) {
-    var href = link.getAttribute('href');
-    var text = (link.textContent || '').trim();
-    if (href && text && !serviceMap[href]) {
-      serviceMap[href] = text;
-    }
-  });
-  var serviceEntries = Object.keys(serviceMap).map(function(href) { return [href, serviceMap[href]]; });
-
   function closeMobileMenu() {
     var overlay = document.getElementById('procoat-mobile-menu');
-    if (overlay) overlay.style.display = 'none';
+    if (!overlay) return;
+    overlay.classList.remove('is-open');
     document.body.style.overflow = '';
+    window.setTimeout(function() {
+      if (!overlay.classList.contains('is-open')) overlay.style.display = 'none';
+    }, 280);
   }
 
-  function menuLink(href, text, css) {
-    var a = document.createElement('a');
-    a.href = href;
-    a.textContent = text;
-    a.style.cssText = css;
-    a.addEventListener('click', closeMobileMenu);
-    return a;
+  function openMobileMenu() {
+    var overlay = document.getElementById('procoat-mobile-menu');
+    if (!overlay) return;
+    overlay.style.display = 'block';
+    document.body.style.overflow = 'hidden';
+    window.requestAnimationFrame(function() {
+      overlay.classList.add('is-open');
+    });
   }
+
+  function buildMobileMenu() {
+    var overlay = document.getElementById('procoat-mobile-menu');
+    if (overlay) return overlay;
+
+    overlay = document.createElement('div');
+    overlay.id = 'procoat-mobile-menu';
+
+    var backdrop = document.createElement('div');
+    backdrop.className = 'pc-backdrop';
+    backdrop.addEventListener('click', closeMobileMenu);
+    overlay.appendChild(backdrop);
+
+    var panel = document.createElement('div');
+    panel.className = 'pc-panel';
+    panel.setAttribute('role', 'dialog');
+    panel.setAttribute('aria-modal', 'true');
+
+    var inner = document.createElement('div');
+    inner.className = 'pc-inner';
+
+    var closeRow = document.createElement('div');
+    closeRow.className = 'pc-close-row';
+    var closeBtn = document.createElement('button');
+    closeBtn.type = 'button';
+    closeBtn.className = 'pc-close';
+    closeBtn.setAttribute('aria-label', 'Close menu');
+    closeBtn.textContent = '×';
+    closeBtn.addEventListener('click', closeMobileMenu);
+    closeRow.appendChild(closeBtn);
+    inner.appendChild(closeRow);
+
+    function makeAccordion(title, items) {
+      var wrap = document.createElement('div');
+      var button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'pc-accordion';
+      button.setAttribute('aria-expanded', 'false');
+      button.innerHTML = '<span>' + title + '</span><span class="pc-chevron">⌄</span>';
+
+      var menu = document.createElement('div');
+      menu.className = 'pc-submenu';
+
+      items.forEach(function(item) {
+        var link = document.createElement('a');
+        link.href = item.href;
+        link.textContent = item.label;
+        link.addEventListener('click', closeMobileMenu);
+        menu.appendChild(link);
+      });
+
+      button.addEventListener('click', function() {
+        var expanded = button.getAttribute('aria-expanded') === 'true';
+        button.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+        menu.classList.toggle('is-open', !expanded);
+      });
+
+      wrap.appendChild(button);
+      wrap.appendChild(menu);
+      return wrap;
+    }
+
+    inner.appendChild(makeAccordion('Drying & Repairs', dryingServices));
+    inner.appendChild(makeAccordion('Cleanup & Emergency', cleanupServices));
+
+    navLinks.forEach(function(item) {
+      var link = document.createElement('a');
+      link.className = 'pc-link';
+      link.href = item.href;
+      link.textContent = item.label;
+      link.addEventListener('click', closeMobileMenu);
+      inner.appendChild(link);
+    });
+
+    var actions = document.createElement('div');
+    actions.className = 'pc-actions';
+
+    var getInTouch = document.createElement('a');
+    getInTouch.href = '/contact-us';
+    getInTouch.className = 'pc-action-primary';
+    getInTouch.textContent = 'Get in touch';
+    getInTouch.addEventListener('click', closeMobileMenu);
+    actions.appendChild(getInTouch);
+
+    var callUs = document.createElement('a');
+    callUs.href = 'tel:+13603254741';
+    callUs.className = 'pc-action-secondary';
+    callUs.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path><path d="M14.05 2a9 9 0 0 1 8 7.94"></path><path d="M14.05 6A5 5 0 0 1 18 10"></path></svg>Call us';
+    actions.appendChild(callUs);
+
+    inner.appendChild(actions);
+    panel.appendChild(inner);
+    overlay.appendChild(panel);
+    document.body.appendChild(overlay);
+    return overlay;
+  }
+
+  buildMobileMenu();
 
   document.querySelectorAll('.grab-navbar-variant-4-mobile-menu-button').forEach(function(btn) {
+    if (btn.dataset.pcMenuBound === '1') return;
+    btn.dataset.pcMenuBound = '1';
     btn.addEventListener('click', function() {
-      var overlay = document.getElementById('procoat-mobile-menu');
-      if (!overlay) {
-        overlay = document.createElement('div');
-        overlay.id = 'procoat-mobile-menu';
-        overlay.style.cssText = 'position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,0.96);overflow-y:auto;padding:20px;';
-
-        var close = document.createElement('button');
-        close.type = 'button';
-        close.innerHTML = '&times;';
-        close.setAttribute('aria-label', 'Close menu');
-        close.style.cssText = 'position:fixed;top:16px;right:20px;color:white;font-size:40px;line-height:1;background:none;border:none;cursor:pointer;z-index:10001;';
-        close.addEventListener('click', closeMobileMenu);
-        overlay.appendChild(close);
-
-        var list = document.createElement('div');
-        list.style.cssText = 'display:flex;flex-direction:column;gap:0;padding-top:60px;';
-        [
-          ['/', 'Home'],
-          ['/about-us', 'About Us'],
-          ['/reviews', 'Reviews'],
-          ['/gallery', 'Gallery'],
-          ['/projects', 'Projects'],
-          ['/contact-us', 'Contact'],
-          ['/blog', 'Blog']
-        ].forEach(function(item) {
-          list.appendChild(menuLink(
-            item[0],
-            item[1],
-            'color:white;font-size:18px;padding:16px;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;'
-          ));
-        });
-
-        var heading = document.createElement('div');
-        heading.textContent = 'Services';
-        heading.style.cssText = 'color:rgb(213,141,110);font-size:14px;padding:20px 16px 8px;font-weight:700;text-transform:uppercase;letter-spacing:2px;';
-        list.appendChild(heading);
-
-        serviceEntries.forEach(function(item) {
-          list.appendChild(menuLink(
-            item[0],
-            item[1],
-            'color:rgba(255,255,255,0.75);font-size:15px;padding:12px 16px 12px 28px;border-bottom:1px solid rgba(255,255,255,0.05);text-decoration:none;font-weight:500;'
-          ));
-        });
-
-        overlay.appendChild(list);
-        document.body.appendChild(overlay);
-      }
-      overlay.style.display = 'block';
-      document.body.style.overflow = 'hidden';
+      openMobileMenu();
     });
   });
 
-  function createDropdown(button) {
+  function createDropdown(button, items) {
     var wrap = button.closest('[data-headlessui-state]') || button.parentElement;
     if (!wrap) return null;
     var existing = wrap.querySelector('.pc-dropdown');
@@ -366,15 +472,11 @@ document.addEventListener('DOMContentLoaded', function() {
 
     var dropdown = document.createElement('div');
     dropdown.className = 'pc-dropdown';
-    dropdown.style.cssText = 'display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);background:rgb(15,15,15);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:8px 0;min-width:280px;max-width:min(90vw,360px);z-index:100;box-shadow:0 10px 40px rgba(0,0,0,0.5);';
 
-    serviceEntries.forEach(function(item) {
+    items.forEach(function(item) {
       var link = document.createElement('a');
-      link.href = item[0];
-      link.textContent = item[1];
-      link.style.cssText = 'display:block;color:rgba(255,255,255,0.75);padding:10px 20px;text-decoration:none;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:0.5px;';
-      link.onmouseover = function() { this.style.background = 'rgba(213,141,110,0.15)'; this.style.color = 'rgb(213,141,110)'; };
-      link.onmouseout = function() { this.style.background = 'none'; this.style.color = 'rgba(255,255,255,0.75)'; };
+      link.href = item.href;
+      link.textContent = item.label;
       dropdown.appendChild(link);
     });
 
@@ -383,12 +485,16 @@ document.addEventListener('DOMContentLoaded', function() {
     return dropdown;
   }
 
-  ['Drying & Repairs', 'Cleanup & Emergency'].forEach(function(label) {
+  [
+    { label: 'Drying & Repairs', items: dryingServices },
+    { label: 'Cleanup & Emergency', items: cleanupServices }
+  ].forEach(function(group) {
     document.querySelectorAll('button, a').forEach(function(btn) {
-      if ((btn.textContent || '').trim() !== label) return;
+      if ((btn.textContent || '').trim() !== group.label) return;
+      if (btn.closest('#procoat-mobile-menu')) return;
       if (btn.dataset.pcDropdownBound === '1') return;
       btn.dataset.pcDropdownBound = '1';
-      var dropdown = createDropdown(btn);
+      var dropdown = createDropdown(btn, group.items);
       if (!dropdown) return;
       btn.addEventListener('click', function(e) {
         e.preventDefault();
@@ -410,30 +516,105 @@ document.addEventListener('DOMContentLoaded', function() {
     }
   });
 
-  var carousel = document.querySelector('.grab-services-carousel .overflow-hidden .flex');
-  var prevBtn = document.querySelector('.grab-carousel-prev');
-  var nextBtn = document.querySelector('.grab-carousel-next');
-  if (carousel && prevBtn && nextBtn) {
-    var currentIndex = 0;
-    var slides = carousel.querySelectorAll('[role="group"]');
-    var total = slides.length;
+  function initServiceTabs() {
+    var section = document.querySelector('.grab-services-section');
+    if (!section) return;
 
-    function visibleCount() { return window.innerWidth >= 1024 ? 3 : 1; }
+    var tabs = Array.prototype.slice.call(section.querySelectorAll('[role="tab"]'));
+    var carouselRoot = section.querySelector('.grab-services-carousel');
+    var track = carouselRoot ? carouselRoot.querySelector('.overflow-hidden .flex') : null;
+    var nav = section.querySelector('nav[aria-label="Services navigation"] ul');
+    var prevBtn = section.querySelector('.grab-carousel-prev');
+    var nextBtn = section.querySelector('.grab-carousel-next');
+    if (!tabs.length || !carouselRoot || !track || !prevBtn || !nextBtn) return;
+
+    var currentSet = 'drying';
+    var currentIndex = 0;
+
+    function setTabVisual(tab, active) {
+      var icon = tab.querySelector('svg');
+      var label = tab.querySelector('span');
+      tab.setAttribute('aria-selected', active ? 'true' : 'false');
+      tab.setAttribute('data-state', active ? 'active' : 'inactive');
+      tab.style.backgroundColor = active ? '#d58d6e' : '#ffffff';
+      if (icon) icon.style.color = active ? '#222428' : '#d58d6e';
+      if (label) label.style.color = active ? '#222428' : '#d58d6e';
+    }
+
+    function visibleCount() {
+      return window.innerWidth >= 1024 ? 3 : 1;
+    }
+
+    function buildNav(items) {
+      if (!nav) return;
+      nav.innerHTML = '';
+      items.forEach(function(item) {
+        var li = document.createElement('li');
+        var link = document.createElement('a');
+        link.href = item.href;
+        link.textContent = item.label;
+        li.appendChild(link);
+        nav.appendChild(li);
+      });
+    }
+
+    function renderSlides(items) {
+      track.innerHTML = '';
+      items.forEach(function(item) {
+        var slide = document.createElement('div');
+        slide.setAttribute('role', 'group');
+        slide.setAttribute('aria-roledescription', 'slide');
+        slide.className = 'min-w-0 shrink-0 grow-0 basis-full pl-2 md:pl-4 lg:basis-1/3';
+        slide.innerHTML = '<article><a class="grab-service-card group relative flex min-h-[329.68px] w-full flex-col items-start justify-end overflow-hidden rounded-xl bg-cover bg-center bg-no-repeat p-5 md:h-auto md:min-h-[400px] md:rounded-2xl md:p-6" style="background-image:linear-gradient(180deg, rgba(0, 0, 0, 0.00) 0%, rgba(0, 0, 0, 0.37) 37%), url(' + item.image + ')" aria-label="View ' + item.label.replace(/"/g, '&quot;') + ' service" href="' + item.href + '"><h3 class="grab-service-label m-0 w-full font-pairing-primary text-2xl font-semibold leading-8 tracking-[-0.48px] text-white opacity-100 transition-opacity duration-300 md:opacity-0 md:group-hover:opacity-100">' + item.label + '</h3></a></article>';
+        track.appendChild(slide);
+      });
+    }
+
     function updateCarousel() {
+      var items = currentSet === 'drying' ? dryingServices : cleanupServices;
       var visible = visibleCount();
-      var maxIndex = Math.max(0, total - visible);
+      var maxIndex = Math.max(0, items.length - visible);
       if (currentIndex > maxIndex) currentIndex = maxIndex;
       if (currentIndex < 0) currentIndex = 0;
-      carousel.style.transition = 'transform 0.3s ease';
-      carousel.style.transform = 'translate3d(' + -(currentIndex * (100 / visible)) + '%, 0, 0)';
+      track.style.transition = 'transform 0.3s ease';
+      track.style.transform = 'translate3d(' + -(currentIndex * (100 / visible)) + '%, 0, 0)';
       prevBtn.disabled = currentIndex <= 0;
       nextBtn.disabled = currentIndex >= maxIndex;
     }
 
-    prevBtn.addEventListener('click', function() { currentIndex -= 1; updateCarousel(); });
-    nextBtn.addEventListener('click', function() { currentIndex += 1; updateCarousel(); });
+    function activate(which) {
+      currentSet = which;
+      currentIndex = 0;
+      var items = which === 'drying' ? dryingServices : cleanupServices;
+      setTabVisual(tabs[0], which === 'drying');
+      setTabVisual(tabs[1], which === 'cleanup');
+      buildNav(items);
+      renderSlides(items);
+      updateCarousel();
+    }
+
+    tabs[0].addEventListener('click', function(e) {
+      e.preventDefault();
+      activate('drying');
+    });
+    tabs[1].addEventListener('click', function(e) {
+      e.preventDefault();
+      activate('cleanup');
+    });
+
+    prevBtn.addEventListener('click', function() {
+      currentIndex -= 1;
+      updateCarousel();
+    });
+    nextBtn.addEventListener('click', function() {
+      currentIndex += 1;
+      updateCarousel();
+    });
     window.addEventListener('resize', updateCarousel);
-    updateCarousel();
+
+    activate('drying');
   }
+
+  initServiceTabs();
 });
 </script></body></html>
