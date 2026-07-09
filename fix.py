@@ -1,6 +1,8 @@
+import argparse
 import re
 import subprocess
 from pathlib import Path
+from urllib.parse import unquote, urlparse
 
 
 ROOT = Path(".")
@@ -8,6 +10,34 @@ BASE_COMMIT = "87d33e4"
 HTML_FILES = sorted(ROOT.rglob("index.html"))
 VIEWPORT = '<meta name="viewport" content="width=device-width, initial-scale=1">'
 FAVICON = '<link rel="icon" type="image/png" href="/images/image_69a87f4e5c7cd75eb83ea1c9.png">'
+BLOG_LINK_RE = re.compile(
+    r'(href=["\'])https://procoatconstructionllc\.com(/blog/[a-z0-9\-]+)(["\'])',
+    re.IGNORECASE,
+)
+NEXT_IMAGE_RE = re.compile(
+    r'/_next/image\?url=([^"\'& >]+)(?:(?:&amp;|&)w=[^"\' >]+)?(?:(?:&amp;|&)q=[^"\' >]+)?',
+    re.IGNORECASE,
+)
+IMAGEKIT_URL_RE = re.compile(
+    r'https://ik\.imagekit\.io/4wu305uo4(?:/tr:[^/]+)?/([^"\'?# >)]+)',
+    re.IGNORECASE,
+)
+TRACKING_SCRIPT_RE = re.compile(
+    r'<script\b[^>]+src=["\'][^"\']*(?:cloud\.umami\.is|/_vercel/insights/)[^"\']*["\'][^>]*>\s*</script>',
+    re.IGNORECASE,
+)
+TRACKING_PRELOAD_RE = re.compile(
+    r'<link\b[^>]+href=["\'][^"\']*cloud\.umami\.is/[^"\']*["\'][^>]*>',
+    re.IGNORECASE,
+)
+IK_PRECONNECT_RE = re.compile(
+    r'<link\b[^>]+href=["\']https://ik\.imagekit\.io["\'][^>]*>',
+    re.IGNORECASE,
+)
+NEXT_IMAGE_PRELOAD_RE = re.compile(
+    r'<link\b[^>]+rel=["\']preload["\'][^>]+/_next/image\?url=[^>]*>',
+    re.IGNORECASE,
+)
 
 INTERACTIVITY_SCRIPT = """<script>
 document.addEventListener('DOMContentLoaded', function() {
@@ -539,19 +569,118 @@ def remove_orphan_stream_fragments(html: str) -> str:
     return html
 
 
-def main() -> None:
+def rewrite_blog_links(html: str) -> str:
+    return BLOG_LINK_RE.sub(r"\1\2\3", html)
+
+
+def local_image_path(url: str) -> str:
+    decoded = unquote(url)
+    if decoded.startswith("/"):
+        return decoded
+
+    parsed = urlparse(decoded)
+    filename = Path(parsed.path).name
+    if not filename:
+        return decoded
+
+    if parsed.netloc.lower() == "ik.imagekit.io":
+        return f"/images/{filename}"
+    if parsed.netloc.lower() == "procoatconstructionllc.com":
+        return parsed.path or decoded
+
+    return decoded
+
+
+def localize_image_urls(html: str) -> str:
+    html = NEXT_IMAGE_PRELOAD_RE.sub("", html)
+    html = TRACKING_PRELOAD_RE.sub("", html)
+    html = IK_PRECONNECT_RE.sub("", html)
+    html = NEXT_IMAGE_RE.sub(lambda match: local_image_path(match.group(1)), html)
+    html = IMAGEKIT_URL_RE.sub(lambda match: f"/images/{match.group(1)}", html)
+    return html
+
+
+def remove_tracking_scripts(html: str) -> str:
+    return TRACKING_SCRIPT_RE.sub("", html)
+
+
+def clean_html(html: str, rewrite_blog_article_links: bool = False) -> tuple[str, int]:
+    html, removed = remove_crashing_scripts(html)
+    html = remove_orphan_stream_fragments(html)
+    html = remove_tracking_scripts(html)
+    html = localize_image_urls(html)
+    html = ensure_viewport(html)
+    html = ensure_favicon(html)
+    if rewrite_blog_article_links:
+        html = rewrite_blog_links(html)
+    html = inject_script(html)
+    return html, removed
+
+
+def resolve_targets(targets: list[str] | None) -> list[Path]:
+    if not targets:
+        return HTML_FILES
+
+    files: set[Path] = set()
+    for target in targets:
+        path = ROOT / target
+        if path.is_dir():
+            files.update(path.rglob("index.html"))
+        elif path.is_file() and path.suffix.lower() == ".html":
+            files.add(path)
+    return sorted(files)
+
+
+def process_files(
+    html_files: list[Path],
+    source: str,
+    rewrite_blog_article_links: bool,
+) -> tuple[int, int]:
     total_removed = 0
-    for html_file in HTML_FILES:
-        html = git_show_html(html_file)
-        html, removed = remove_crashing_scripts(html)
-        html = remove_orphan_stream_fragments(html)
-        html = ensure_viewport(html)
-        html = ensure_favicon(html)
-        html = inject_script(html)
+    for html_file in html_files:
+        if source == "git":
+            html = git_show_html(html_file)
+        else:
+            html = html_file.read_text(encoding="utf-8", errors="ignore")
+
+        html, removed = clean_html(
+            html,
+            rewrite_blog_article_links=rewrite_blog_article_links,
+        )
         html_file.write_text(html, encoding="utf-8")
         total_removed += removed
 
-    print(f"HTML files processed: {len(HTML_FILES)}")
+    return len(html_files), total_removed
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--source",
+        choices=("git", "current"),
+        default="git",
+        help="Use HTML from the base git commit or current files on disk.",
+    )
+    parser.add_argument(
+        "--targets",
+        nargs="*",
+        help="Optional directories or HTML files to process.",
+    )
+    parser.add_argument(
+        "--rewrite-blog-links",
+        action="store_true",
+        help="Rewrite absolute blog article hrefs to local root-relative paths.",
+    )
+    args = parser.parse_args()
+
+    html_files = resolve_targets(args.targets)
+    processed, total_removed = process_files(
+        html_files,
+        source=args.source,
+        rewrite_blog_article_links=args.rewrite_blog_links,
+    )
+
+    print(f"HTML files processed: {processed}")
     print(f"Next.js/runtime script tags removed: {total_removed}")
 
 
