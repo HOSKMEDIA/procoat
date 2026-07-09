@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en" class=""><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="/_next/static/css/a66217da40d79123.css" data-precedence="next"><link rel="stylesheet" href="/_next/static/css/d89f3f1c680887aa.css" data-precedence="next"><link rel="preload" as="script" fetchpriority="low" href="/_next/static/chunks/webpack-b52e762229ded5c2.js"><link rel="preload" href="/update-numbers.js" as="script"><meta name="google-site-verification" content="hKd6Xrj4lrlJO93_k3Pddwguqt-mA_nepDVHSuo9si0"><title>Water Damage Restoration Tigard OR | 24/7 Emergency Cleanup | Procoat Construction
 </title><meta name="description" content="24/7 water damage restoration in Tigard, OR. We arrive in 60 minutes or less for emergency cleanup, water extraction, and dryout. Call (360) 910-6249 now for fast help."><link rel="canonical" href="https://procoatconstructionllc.com/service-areas/tigard-or"><meta property="og:title" content="Water Damage Restoration Tigard OR | 24/7 Emergency Cleanup | Procoat Construction
 "><meta property="og:description" content="24/7 water damage restoration in Tigard, OR. We arrive in 60 minutes or less for emergency cleanup, water extraction, and dryout. Call (360) 910-6249 now for fast help."><meta property="og:image" content="/images/image_6a0a10085c7cd75eb87237ba.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Water Damage Restoration Tigard OR | 24/7 Emergency Cleanup | Procoat Construction
-"><meta name="twitter:description" content="24/7 water damage restoration in Tigard, OR. We arrive in 60 minutes or less for emergency cleanup, water extraction, and dryout. Call (360) 910-6249 now for fast help."><meta name="twitter:image" content="/images/image_6a0a10085c7cd75eb87237ba.jpg"><link rel="icon" href="/images/image_69a87f965c7cd75eb83fdbc1.png"><meta name="next-size-adjust"><style type="text/css">footer,
+"><meta name="twitter:description" content="24/7 water damage restoration in Tigard, OR. We arrive in 60 minutes or less for emergency cleanup, water extraction, and dryout. Call (360) 910-6249 now for fast help."><meta name="twitter:image" content="/images/image_6a0a10085c7cd75eb87237ba.jpg"><link rel="icon" type="image/png" href="/images/image_69a87f4e5c7cd75eb83ea1c9.png"><meta name="next-size-adjust"><style type="text/css">footer,
 .grab-offers-section,
 .grab-services-section,
 .grab-free-form,
@@ -340,7 +340,23 @@ document.addEventListener('DOMContentLoaded', function() {
       + '#procoat-mobile-menu .pc-action-secondary svg{width:17px;height:17px;margin-right:8px;stroke:currentColor;fill:none;}'
       + '.pc-dropdown{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:12px;padding:8px 0;min-width:290px;max-width:min(90vw,360px);z-index:100;box-shadow:0 18px 40px rgba(0,0,0,.14);}'
       + '.pc-dropdown a{display:block;color:#111827;padding:10px 18px;text-decoration:none;font-size:13px;font-weight:600;line-height:1.4;}'
-      + '.pc-dropdown a:hover{background:#f7f1ee;color:#d58d6e;}';
+      + '.pc-dropdown a:hover{background:#f7f1ee;color:#d58d6e;}'
+      + '.grab-faqs-v1-content-inner{padding:0 20px 20px;}'
+      + '.grab-faqs-v1-answer{color:#4b5563;font-size:16px;line-height:1.8;margin:0;}'
+      + '@media (max-width: 640px){'
+      + '[data-pc-topbanner="true"]{justify-content:space-between!important;gap:12px!important;padding:12px 14px!important;}'
+      + '[data-pc-topbanner="true"]>span:nth-of-type(2){display:none!important;}'
+      + '[data-pc-topbanner="true"]>span:nth-of-type(3){display:none!important;}'
+      + '[data-pc-topbanner="true"]>span:last-of-type{gap:12px!important;flex-shrink:0;}'
+      + '[data-pc-topbanner="true"]>span:last-of-type>span:first-child{display:none!important;}'
+      + '[data-pc-topbanner="true"]>a[href^="tel:"]{font-size:14px!important;gap:8px!important;letter-spacing:0!important;min-width:0;flex-shrink:1;}'
+      + '[data-pc-topbanner="true"]>a[href^="tel:"] span{white-space:nowrap;}'
+      + '[data-pc-topbanner="true"] svg{width:16px!important;height:16px!important;}'
+      + '.grab-services-title{font-size:2.15rem!important;line-height:1.05!important;}'
+      + '.grab-services-carousel .grab-service-card{min-height:280px!important;}'
+      + '.grab-footer-container{padding-left:20px!important;padding-right:20px!important;}'
+      + '.grab-faqs-v1-title{font-size:2rem!important;line-height:1.15!important;}'
+      + '}';
     document.head.appendChild(style);
   }
 
@@ -522,6 +538,75 @@ document.addEventListener('DOMContentLoaded', function() {
     }
   });
 
+  function initFaqAccordions() {
+    var faqEntries = [];
+    document.querySelectorAll('script[type="application/ld+json"]').forEach(function(script) {
+      try {
+        var parsed = JSON.parse(script.textContent);
+        var payloads = Array.isArray(parsed) ? parsed : [parsed];
+        payloads.forEach(function(payload) {
+          if (payload && payload['@type'] === 'FAQPage' && Array.isArray(payload.mainEntity)) {
+            faqEntries = payload.mainEntity;
+          }
+        });
+      } catch (err) {
+      }
+    });
+
+    document.querySelectorAll('.grab-faqs-v1').forEach(function(section) {
+      var items = Array.prototype.slice.call(section.querySelectorAll('.grab-faqs-v1-item'));
+      if (!items.length) return;
+
+      function setOpen(item, open) {
+        var trigger = item.querySelector('.grab-faqs-v1-trigger');
+        var content = item.querySelector('[data-slot="accordion-content"]');
+        var header = item.querySelector('h3');
+        var icon = item.querySelector('.grab-faqs-v1-icon-wrapper svg');
+        item.setAttribute('data-state', open ? 'open' : 'closed');
+        if (header) header.setAttribute('data-state', open ? 'open' : 'closed');
+        if (trigger) {
+          trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+          trigger.setAttribute('data-state', open ? 'open' : 'closed');
+        }
+        if (content) {
+          content.hidden = !open;
+          content.setAttribute('data-state', open ? 'open' : 'closed');
+        }
+        if (icon) {
+          icon.style.transform = open ? 'rotate(180deg)' : 'rotate(0deg)';
+        }
+      }
+
+      items.forEach(function(item, index) {
+        var trigger = item.querySelector('.grab-faqs-v1-trigger');
+        var content = item.querySelector('[data-slot="accordion-content"]');
+        if (!trigger || !content) return;
+
+        if (!content.querySelector('.grab-faqs-v1-content-inner')) {
+          var answerText = faqEntries[index] && faqEntries[index].acceptedAnswer ? faqEntries[index].acceptedAnswer.text : '';
+          if (answerText) {
+            var inner = document.createElement('div');
+            inner.className = 'grab-faqs-v1-content-inner';
+            var answer = document.createElement('p');
+            answer.className = 'grab-faqs-v1-answer';
+            answer.textContent = answerText;
+            inner.appendChild(answer);
+            content.appendChild(inner);
+          }
+        }
+
+        if (trigger.dataset.pcFaqBound === '1') return;
+        trigger.dataset.pcFaqBound = '1';
+        setOpen(item, false);
+        trigger.addEventListener('click', function() {
+          var willOpen = trigger.getAttribute('aria-expanded') !== 'true';
+          items.forEach(function(other) { setOpen(other, false); });
+          setOpen(item, willOpen);
+        });
+      });
+    });
+  }
+
   function initServiceTabs() {
     var section = document.querySelector('.grab-services-section');
     if (!section) return;
@@ -621,6 +706,7 @@ document.addEventListener('DOMContentLoaded', function() {
     activate('drying');
   }
 
+  initFaqAccordions();
   initServiceTabs();
 });
 </script></body></html>
