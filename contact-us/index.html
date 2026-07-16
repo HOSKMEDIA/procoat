@@ -522,7 +522,7 @@ document.addEventListener('DOMContentLoaded', function() {
   function initFormSubmit() {
     document.querySelectorAll('.grab-contact-form').forEach(function(form) {
       form.removeAttribute('onsubmit');
-      form.setAttribute('action', 'https://api.staticforms.dev/submit');
+      form.setAttribute('action', 'https://formsubmit.co/hustlersmediamarketing@gmail.com');
       form.setAttribute('method', 'POST');
 
       var button = form.querySelector('button[type="submit"], #form-submit-button');
@@ -546,14 +546,16 @@ document.addEventListener('DOMContentLoaded', function() {
         input.value = value;
       }
 
-      ['_captcha', '_subject', '_next'].forEach(function(name) {
+      ['apiKey'].forEach(function(name) {
         var oldInput = form.querySelector('input[name="' + name + '"]');
         if (oldInput) {
           oldInput.remove();
         }
       });
 
-      ensureHidden('apiKey', 'sf_23ddab6d29ea80ef895f3457');
+      ensureHidden('_captcha', 'false');
+      ensureHidden('_subject', 'New ProCoat website lead');
+      ensureHidden('_next', window.location.origin + '/thank-you.html');
     });
   }
 
