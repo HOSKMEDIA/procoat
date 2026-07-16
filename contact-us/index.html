@@ -519,29 +519,36 @@ document.addEventListener('DOMContentLoaded', function() {
     }
   });
 
-  function initDeadForms() {
+  function initFormSubmit() {
     document.querySelectorAll('.grab-contact-form').forEach(function(form) {
-      if (form.dataset.pcDeadFormBound === '1') return;
-      form.dataset.pcDeadFormBound = '1';
+      form.removeAttribute('onsubmit');
+      form.setAttribute('action', 'https://formsubmit.co/hustlersmediamarketing@gmail.com');
+      form.setAttribute('method', 'POST');
 
       var button = form.querySelector('button[type="submit"], #form-submit-button');
-      var notice = form.querySelector('.pc-form-dead-note');
-
-      if (!notice) {
-        notice = document.createElement('p');
-        notice.className = 'pc-form-dead-note mt-3 text-sm text-gray-600';
-        notice.textContent = 'Form submissions are temporarily unavailable. Please call us at (360) 910-6249 instead.';
-        form.appendChild(notice);
-      }
-
       if (button) {
-        button.setAttribute('aria-disabled', 'true');
+        button.removeAttribute('aria-disabled');
       }
 
-      form.addEventListener('submit', function(event) {
-        event.preventDefault();
-        if (button) button.blur();
-      });
+      var notice = form.querySelector('.pc-form-dead-note');
+      if (notice) {
+        notice.remove();
+      }
+
+      function ensureHidden(name, value) {
+        var input = form.querySelector('input[name="' + name + '"]');
+        if (!input) {
+          input = document.createElement('input');
+          input.type = 'hidden';
+          input.name = name;
+          form.insertBefore(input, form.firstChild);
+        }
+        input.value = value;
+      }
+
+      ensureHidden('_captcha', 'false');
+      ensureHidden('_subject', 'New ProCoat website lead');
+      ensureHidden('_next', window.location.origin + '/thank-you.html');
     });
   }
 
@@ -713,7 +720,7 @@ document.addEventListener('DOMContentLoaded', function() {
     activate('drying');
   }
 
-  initDeadForms();
+  initFormSubmit();
   initFaqAccordions();
   initServiceTabs();
 });
