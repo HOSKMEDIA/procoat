@@ -44,7 +44,7 @@
     }
 
     .pc-features-inner {
-      max-width: 1200px;
+      max-width: 1080px;
       margin: 0 auto;
     }
 
@@ -81,19 +81,25 @@
 
     .pc-features-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 28px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 26px;
+      align-items: stretch;
     }
 
     .pc-feature-card {
       background: #fff;
-      border-radius: 14px;
-      padding: 36px 28px;
+      border-radius: 16px;
+      min-height: 306px;
+      padding: 40px 30px 36px;
       text-align: center;
       border: 1px solid rgba(var(--derivative-color-200), 0.6);
+      box-shadow: 0 8px 22px rgba(var(--derivative-color-900), 0.035);
       transition: transform 0.35s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.35s cubic-bezier(0.23, 1, 0.32, 1);
       position: relative;
       overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
     }
 
     .pc-feature-card::after {
@@ -110,8 +116,8 @@
     }
 
     .pc-feature-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 16px 36px rgba(var(--derivative-color-900), 0.08);
+      transform: translateY(-7px);
+      box-shadow: 0 18px 38px rgba(var(--derivative-color-900), 0.1);
     }
 
     .pc-feature-card:hover::after {
@@ -153,24 +159,25 @@
       margin: 0;
     }
 
-    @media (max-width: 960px) {
+    @media (max-width: 900px) {
       .pc-features-grid {
         grid-template-columns: repeat(2, 1fr);
       }
     }
 
-    @media (max-width: 520px) {
+    @media (max-width: 600px) {
       .pc-features-root {
         padding: 56px 16px;
       }
 
       .pc-features-grid {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: 1fr;
         gap: 16px;
       }
 
       .pc-feature-card {
-        padding: 28px 16px;
+        min-height: 0;
+        padding: 30px 24px;
       }
 
       .pc-feature-stat {
