@@ -1,0 +1,304 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.procoatconstructionllc.com"
+        }
+      ],
+      "destination": "https://procoatconstructionllc.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-barberton-wa",
+      "destination": "/service-areas/barberton-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-battle-ground-wa",
+      "destination": "/service-areas/battle-ground-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-brush-prairie-wa",
+      "destination": "/service-areas/brush-prairie-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-camas-wa",
+      "destination": "/service-areas/camas-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-felida-wa",
+      "destination": "/service-areas/felida-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-five-corners-wa",
+      "destination": "/service-areas/five-corners-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-hazel-dell-wa",
+      "destination": "/service-areas/hazel-dell-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-hockinson-wa",
+      "destination": "/service-areas/hockinson-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-la-center-wa",
+      "destination": "/service-areas/la-center-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-lake-shore-wa",
+      "destination": "/service-areas/lake-shore-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-meadow-glade-wa",
+      "destination": "/service-areas/meadow-glade-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-minnehaha-wa",
+      "destination": "/service-areas/minnehaha-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-mount-vista-wa",
+      "destination": "/service-areas/mount-vista-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-orchards-wa",
+      "destination": "/service-areas/orchards-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-ridgefield-wa",
+      "destination": "/service-areas/ridgefield-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-salmon-creek-wa",
+      "destination": "/service-areas/salmon-creek-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-walnut-grove-wa",
+      "destination": "/service-areas/walnut-grove-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-washougal-wa",
+      "destination": "/service-areas/washougal-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-woodland-wa",
+      "destination": "/service-areas/woodland-wa",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/water-damage-restoration-yacolt-wa",
+      "destination": "/service-areas/yacolt-wa",
+      "permanent": true
+    },
+    {
+      "source": "/projects/attic-mold-remediation-done-right-in-vancouver-wa",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/projects/crawl-space-water-damage-restoration-in-vancouver-wa",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/projects/effective-water-damage-management-at-home",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/projects/efficient-crawl-space-water-damage-restoration-in-vancouver",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/projects/emergency-pipe-burst-restoration-in-vancouver-wa",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-home-lvp-demo-and-flooring-install-in-vancouver-wa",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-scale-water-damage-cleanup-and-rebuild-in-vancouver-wa",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/projects/hidden-moisture-is-where-the-real-damage-starts",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/projects/llms.txt",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/projects/rapid-response-to-crawl-space-water-damage",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/projects/rapid-response-to-water-damage-in-washougal-wa",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/projects/roof-leak-water-damage-what-it-really-looks-like-inside-your-walls",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/projects/swift-response-to-water-damage-in-washougal-wa",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/projects/water-damage-repair-and-bathroom-rebuild",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/projects/water-damage-restoration-done-right-start-to-finish/llms.txt",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/projects/why-a-swollen-baseboard-is-never-just-a-baseboard",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/projects/water-damage-restoration-done-right-start-to-finish",
+      "destination": "/services/247-emergency-water-damage-restoration",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/llms.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/llms-full.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/llms-home.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/robots.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/:path*/llms.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/faq.json",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "ai-seo-reports": false
+    }
+  }
+}

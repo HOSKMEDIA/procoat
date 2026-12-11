@@ -1,0 +1,44 @@
+name: AI SEO live check
+# Tests the live production site with real curl requests (browser and AI crawler user-agents)
+# after each deploy and every Monday. Results are added to the ai-seo-reports branch.
+on:
+  push:
+    branches: [master]
+  schedule:
+    - cron: "17 14 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ai-seo-verify
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for Vercel production deploy
+        if: github.event_name == 'push'
+        run: sleep 180
+      - name: Run live checks
+        id: check
+        run: python3 scripts/ai-seo/verify.py
+        continue-on-error: true
+      - name: Add report to the ai-seo-reports branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          if git fetch origin ai-seo-reports:ai-seo-reports; then
+            git worktree add "$RUNNER_TEMP/rep" ai-seo-reports
+          else
+            git worktree add --orphan -b ai-seo-reports "$RUNNER_TEMP/rep"
+          fi
+          cp reports/ai-seo-report.md reports/ai-seo-report.json "$RUNNER_TEMP/rep/"
+          cd "$RUNNER_TEMP/rep"
+          git add ai-seo-report.md ai-seo-report.json
+          git commit -qm "AI SEO live check ${GITHUB_SHA::7}" || echo "no change"
+          git push origin ai-seo-reports
+      - name: Fail if checks failed
+        if: steps.check.outcome == 'failure'
+        run: exit 1

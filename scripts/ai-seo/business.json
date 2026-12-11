@@ -1,0 +1,61 @@
+{
+  "_note": "Verified business facts used in llms.txt and llms-full.txt. Only put facts here that are shown on the live website. Edit this file, not the generated .txt files.",
+  "name": "ProCoat Construction & Restoration LLC",
+  "short_name": "ProCoat",
+  "description": "Family-owned water damage restoration and reconstruction company based in Vancouver, Washington. Provides 24/7 emergency water extraction, structural drying, mold remediation and repairs for homes and businesses in Clark and Cowlitz Counties, WA and the Portland metro, OR.",
+  "website": "https://procoatconstructionllc.com",
+  "phone": "(360) 910-6249",
+  "email": "procoatconstruction@icloud.com",
+  "address": "1719 SE Blairmont Dr, Vancouver, WA 98683",
+  "hours": "Open 24 hours a day, 7 days a week, including holidays",
+  "emergency": "24/7 emergency water damage response. Call (360) 910-6249.",
+  "service_area": "Clark County and Cowlitz County, Washington (Vancouver, Camas, Washougal, Battle Ground, Ridgefield, Brush Prairie, Salmon Creek, Hazel Dell, La Center, Woodland, Longview, Kelso, Kalama and nearby communities) and the Portland metro, Oregon (Portland, Gresham, Troutdale, Fairview, Happy Valley, Clackamas, Milwaukie, Oregon City, Lake Oswego, Beaverton, Hillsboro, Tigard, Tualatin and nearby communities).",
+  "credentials": [
+    "Washington contractor license #PROCOCR781DM (as shown on the website)",
+    "The website states the company is licensed, insured and bonded in Oregon and Washington"
+  ],
+  "insurance": "Works with policyholders of all insurance carriers on the restoration side of a claim: damage documentation, moisture logs, Xactimate estimates, adjuster meetings and direct billing with the customer's authorization. ProCoat is not a public adjuster and is not affiliated with any insurance company.",
+  "social": [
+    "https://www.facebook.com/PROCOATCONSTRUCTIONLLC",
+    "https://www.instagram.com/procoat_construction_llc/"
+  ],
+  "key_pages": [
+    [
+      "/",
+      "Homepage"
+    ],
+    [
+      "/about-us",
+      "About ProCoat"
+    ],
+    [
+      "/contact-us",
+      "Contact and free estimate"
+    ],
+    [
+      "/faq",
+      "Water damage FAQ (machine-readable copy: /faq.json)"
+    ],
+    [
+      "/reviews",
+      "Customer reviews"
+    ],
+    [
+      "/gallery",
+      "Project gallery and before-and-after photos"
+    ],
+    [
+      "/service-areas",
+      "All service areas"
+    ],
+    [
+      "/blog",
+      "Guides and articles"
+    ]
+  ],
+  "insurance_pages": [
+    "/services/water-damage-insurance-claim-assistance",
+    "/services/state-farm-water-damage-claim-help",
+    "/services/allstate-water-damage-claim-help"
+  ]
+}
