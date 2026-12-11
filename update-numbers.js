@@ -38,7 +38,7 @@
     function replaceTextInElement(element, normalized, formatted) {
         // if element has no children, replace all text content
         if (element.children.length === 0) {
-            const text = element.textContent ? .trim() || "";
+            const text = element.textContent ?.trim() || "";
             if (normalizePhone(text) === normalized) {
                 element.textContent = formatted;
             }
@@ -60,7 +60,7 @@
         }
 
         textNodes.forEach((textNode) => {
-            const text = textNode.textContent ? .trim() || "";
+            const text = textNode.textContent ?.trim() || "";
             if (normalizePhone(text) === normalized) {
                 textNode.textContent = formatted;
             }
@@ -100,7 +100,7 @@
         const phoneTextElements = document.querySelectorAll(".phone-number-text");
 
         phoneTextElements.forEach((element) => {
-            const originalText = element.textContent ? .trim() || "";
+            const originalText = element.textContent ?.trim() || "";
             const normalized = normalizePhone(originalText);
             const tracking = numberMap[normalized];
 
@@ -123,9 +123,9 @@
                 mutation.addedNodes.forEach((node) => {
                     if (node.nodeType === Node.ELEMENT_NODE) {
                         if (
-                            (node.tagName === "A" && node.href ? .startsWith("tel:")) ||
-                            node.classList ? .contains("phone-number-text") ||
-                            node.querySelectorAll ? .("a[href^='tel:'], .phone-number-text")
+                            (node.tagName === "A" && node.href ?.startsWith("tel:")) ||
+                            node.classList ?.contains("phone-number-text") ||
+                            node.querySelectorAll ?.("a[href^='tel:'], .phone-number-text")
                             .length > 0
                         ) {
                             hasNewPhoneContent = true;
