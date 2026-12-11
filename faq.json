@@ -1,0 +1,477 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://procoatconstructionllc.com/faq",
+  "publisher": {
+    "@type": "Organization",
+    "name": "ProCoat Construction & Restoration LLC",
+    "telephone": "(360) 910-6249",
+    "url": "https://procoatconstructionllc.com/"
+  },
+  "categories": [
+    {
+      "name": "Emergency Response",
+      "questions": [
+        {
+          "question": "Does ProCoat offer 24/7 emergency water damage service?",
+          "answer": "Yes. ProCoat Construction & Restoration LLC answers (360) 910-6249 24 hours a day, 365 days a year, and dispatches crews for water emergencies day or night."
+        },
+        {
+          "question": "Where is ProCoat located?",
+          "answer": "Our office is at 1719 SE Blairmont Dr, Vancouver, WA 98683, in east Vancouver near Cascade Park."
+        },
+        {
+          "question": "What areas does ProCoat serve?",
+          "answer": "Clark County and Cowlitz County in Washington, including Vancouver, Camas, Washougal, Battle Ground and Ridgefield, and the Portland metro in Oregon, including Portland, Gresham, Happy Valley and Beaverton."
+        },
+        {
+          "question": "How fast can ProCoat arrive?",
+          "answer": "For most of Vancouver and nearby east Portland, we typically arrive within about an hour. Farther areas depend on distance, traffic and weather; we give you a realistic arrival time when you call."
+        },
+        {
+          "question": "What should I do first when I find water damage?",
+          "answer": "Shut off the water source, turn off power to wet areas if you can do so safely, move valuables out of the water, take photos and call a restoration company."
+        },
+        {
+          "question": "Is it safe to stay in my home after water damage?",
+          "answer": "Often yes, if the damage is limited and there are no electrical, structural or contamination hazards. Sewage or floodwater, sagging ceilings and wet electrical areas are reasons to stay out of the affected space."
+        },
+        {
+          "question": "What are the signs of hidden water damage?",
+          "answer": "Musty odors, stains on ceilings or walls, bubbling paint, soft or cupping floors, unexplained high water bills, and a water meter that moves when all fixtures are off."
+        }
+      ]
+    },
+    {
+      "name": "Insurance & Billing",
+      "questions": [
+        {
+          "question": "Does ProCoat work with insurance companies?",
+          "answer": "Yes. We work with policyholders of all major insurance carriers, document the damage, prepare Xactimate estimates, meet adjusters about our scope and can bill your insurer directly with your authorization."
+        },
+        {
+          "question": "Is ProCoat a preferred vendor for any insurer?",
+          "answer": "No. ProCoat is an independent contractor, not affiliated with any insurance company. You can generally choose your own restoration contractor."
+        },
+        {
+          "question": "Does homeowners insurance cover water damage?",
+          "answer": "Many policies cover sudden and accidental water damage, such as a burst pipe or failed supply line. Flood, gradual leaks, wear and tear and sewer backup without an endorsement are commonly excluded. Your policy controls."
+        },
+        {
+          "question": "What do I pay if insurance covers the job?",
+          "answer": "Typically your deductible and any work your policy does not cover. We explain this before work starts."
+        },
+        {
+          "question": "Is ProCoat a public adjuster?",
+          "answer": "No. We are a restoration contractor. We document the damage and our scope, but we do not negotiate coverage on your behalf."
+        },
+        {
+          "question": "Where can Washington homeowners get free help with an insurance problem?",
+          "answer": "The Washington Office of the Insurance Commissioner offers free consumer advocacy at 800-562-6900."
+        },
+        {
+          "question": "Where can Oregon homeowners get free help with an insurance problem?",
+          "answer": "The Oregon Division of Financial Regulation offers free consumer advocates at 888-877-4894."
+        },
+        {
+          "question": "Can I use ProCoat without filing an insurance claim?",
+          "answer": "Yes. Many customers pay directly for smaller losses. We provide a clear estimate either way."
+        }
+      ]
+    },
+    {
+      "name": "Drying & Restoration Process",
+      "questions": [
+        {
+          "question": "How long does it take to dry a house after water damage?",
+          "answer": "Most homes dry in about three to five days with commercial equipment. Time depends on materials, how long they were wet and conditions. We take daily moisture readings to confirm."
+        },
+        {
+          "question": "Why can't I just use fans?",
+          "answer": "Fans move air but don't remove moisture from the air or pull it out of framing and subfloors. Professional drying uses dehumidifiers and air movers with daily monitoring."
+        },
+        {
+          "question": "How soon can mold start after water damage?",
+          "answer": "Mold can begin growing on wet materials within about 24 to 48 hours, which is why fast extraction and drying matter."
+        },
+        {
+          "question": "What are the categories of water damage?",
+          "answer": "Category 1 is clean water, such as a supply line. Category 2 is gray water with some contamination, such as a washing machine discharge. Category 3 is grossly contaminated, such as sewage or floodwater."
+        },
+        {
+          "question": "Will you have to tear out drywall?",
+          "answer": "Only where readings show the drywall can't be dried or the water was contaminated. We often cut a short distance above the wet line instead of floor to ceiling."
+        },
+        {
+          "question": "Can wet carpet be saved?",
+          "answer": "Sometimes. Carpet soaked with clean water and extracted quickly can often be dried; the pad usually needs replacing. Carpet touched by contaminated water should be removed."
+        },
+        {
+          "question": "Can hardwood floors be saved after water damage?",
+          "answer": "Often, if drying starts early. Floor-drying mats pull moisture out of the boards. Severely cupped or delaminated floors may need replacement."
+        },
+        {
+          "question": "What equipment does ProCoat use?",
+          "answer": "Truck-mounted and portable extractors, LGR dehumidifiers, air movers, HEPA air scrubbers, floor-drying mats, thermal cameras and moisture meters."
+        }
+      ]
+    },
+    {
+      "name": "Repairs & Rebuild",
+      "questions": [
+        {
+          "question": "Does ProCoat do the repairs after drying?",
+          "answer": "Yes. ProCoat is a licensed Washington general contractor (WA Lic #PROCOCR781DM), so we rebuild drywall, trim, cabinets, paint and flooring."
+        },
+        {
+          "question": "How long do repairs take after drying?",
+          "answer": "It depends on the scope. Small rooms may take a few days; kitchens and larger areas take longer. We provide a timeline with the estimate."
+        },
+        {
+          "question": "Can you match my existing finishes?",
+          "answer": "We match drywall texture, paint and trim as closely as possible and help you choose flooring and finishes when matches aren't available."
+        },
+        {
+          "question": "Do you remodel kitchens and bathrooms?",
+          "answer": "Yes. We rebuild kitchens and bathrooms after water damage and also offer remodeling services."
+        }
+      ]
+    },
+    {
+      "name": "Common Causes",
+      "questions": [
+        {
+          "question": "What are the most common causes of water damage in the Vancouver area?",
+          "answer": "Burst and frozen pipes, water heater failures, appliance hose and supply line leaks, toilet overflows, roof leaks, crawl space flooding and storm runoff."
+        },
+        {
+          "question": "Why do pipes freeze in east Vancouver and east Portland?",
+          "answer": "Cold east winds from the Columbia River Gorge can keep temperatures below freezing for days, especially in east Vancouver, Camas, Washougal and east Multnomah County."
+        },
+        {
+          "question": "How long do water heaters last?",
+          "answer": "Many tank water heaters are designed to last roughly 8 to 12 years. Check yours for rust, moisture and age."
+        },
+        {
+          "question": "What causes crawl space water?",
+          "answer": "Heavy rain, high groundwater, poor drainage, downspouts that empty near the foundation and plumbing leaks under the house."
+        },
+        {
+          "question": "Can my air conditioner cause water damage?",
+          "answer": "Yes. Clogged condensate lines, overflowing drain pans and failed condensate pumps can leak into ceilings, closets and floors."
+        }
+      ]
+    },
+    {
+      "name": "Prevention",
+      "questions": [
+        {
+          "question": "How can I prevent frozen pipes?",
+          "answer": "Keep the heat on, insulate pipes in crawl spaces and garages, disconnect hoses, cover hose bibs and open cabinet doors on exterior walls during freezes."
+        },
+        {
+          "question": "What maintenance prevents water damage?",
+          "answer": "Replace rubber washing machine hoses with braided lines, check under sinks, test sump pumps before the rainy season, clean gutters, service your HVAC condensate line and watch your water heater's age."
+        },
+        {
+          "question": "Are leak detectors worth it?",
+          "answer": "Yes. Inexpensive leak sensors near water heaters, washers and sinks can alert you early. Automatic shut-off valves can stop a leak before major damage."
+        },
+        {
+          "question": "Should I know where my main water shut-off is?",
+          "answer": "Yes. Find it before an emergency. It's often in a garage, utility closet, crawl space or at the meter box near the street."
+        }
+      ]
+    }
+  ],
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does ProCoat offer 24/7 emergency water damage service?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. ProCoat Construction & Restoration LLC answers (360) 910-6249 24 hours a day, 365 days a year, and dispatches crews for water emergencies day or night."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is ProCoat located?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our office is at 1719 SE Blairmont Dr, Vancouver, WA 98683, in east Vancouver near Cascade Park."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What areas does ProCoat serve?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Clark County and Cowlitz County in Washington, including Vancouver, Camas, Washougal, Battle Ground and Ridgefield, and the Portland metro in Oregon, including Portland, Gresham, Happy Valley and Beaverton."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How fast can ProCoat arrive?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For most of Vancouver and nearby east Portland, we typically arrive within about an hour. Farther areas depend on distance, traffic and weather; we give you a realistic arrival time when you call."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I do first when I find water damage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Shut off the water source, turn off power to wet areas if you can do so safely, move valuables out of the water, take photos and call a restoration company."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it safe to stay in my home after water damage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Often yes, if the damage is limited and there are no electrical, structural or contamination hazards. Sewage or floodwater, sagging ceilings and wet electrical areas are reasons to stay out of the affected space."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the signs of hidden water damage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Musty odors, stains on ceilings or walls, bubbling paint, soft or cupping floors, unexplained high water bills, and a water meter that moves when all fixtures are off."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does ProCoat work with insurance companies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We work with policyholders of all major insurance carriers, document the damage, prepare Xactimate estimates, meet adjusters about our scope and can bill your insurer directly with your authorization."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is ProCoat a preferred vendor for any insurer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. ProCoat is an independent contractor, not affiliated with any insurance company. You can generally choose your own restoration contractor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does homeowners insurance cover water damage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many policies cover sudden and accidental water damage, such as a burst pipe or failed supply line. Flood, gradual leaks, wear and tear and sewer backup without an endorsement are commonly excluded. Your policy controls."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do I pay if insurance covers the job?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Typically your deductible and any work your policy does not cover. We explain this before work starts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is ProCoat a public adjuster?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. We are a restoration contractor. We document the damage and our scope, but we do not negotiate coverage on your behalf."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can Washington homeowners get free help with an insurance problem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Washington Office of the Insurance Commissioner offers free consumer advocacy at 800-562-6900."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can Oregon homeowners get free help with an insurance problem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Oregon Division of Financial Regulation offers free consumer advocates at 888-877-4894."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use ProCoat without filing an insurance claim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Many customers pay directly for smaller losses. We provide a clear estimate either way."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take to dry a house after water damage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most homes dry in about three to five days with commercial equipment. Time depends on materials, how long they were wet and conditions. We take daily moisture readings to confirm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why can't I just use fans?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fans move air but don't remove moisture from the air or pull it out of framing and subfloors. Professional drying uses dehumidifiers and air movers with daily monitoring."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How soon can mold start after water damage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mold can begin growing on wet materials within about 24 to 48 hours, which is why fast extraction and drying matter."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the categories of water damage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Category 1 is clean water, such as a supply line. Category 2 is gray water with some contamination, such as a washing machine discharge. Category 3 is grossly contaminated, such as sewage or floodwater."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will you have to tear out drywall?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only where readings show the drywall can't be dried or the water was contaminated. We often cut a short distance above the wet line instead of floor to ceiling."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can wet carpet be saved?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sometimes. Carpet soaked with clean water and extracted quickly can often be dried; the pad usually needs replacing. Carpet touched by contaminated water should be removed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can hardwood floors be saved after water damage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Often, if drying starts early. Floor-drying mats pull moisture out of the boards. Severely cupped or delaminated floors may need replacement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What equipment does ProCoat use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Truck-mounted and portable extractors, LGR dehumidifiers, air movers, HEPA air scrubbers, floor-drying mats, thermal cameras and moisture meters."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does ProCoat do the repairs after drying?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. ProCoat is a licensed Washington general contractor (WA Lic #PROCOCR781DM), so we rebuild drywall, trim, cabinets, paint and flooring."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long do repairs take after drying?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on the scope. Small rooms may take a few days; kitchens and larger areas take longer. We provide a timeline with the estimate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you match my existing finishes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We match drywall texture, paint and trim as closely as possible and help you choose flooring and finishes when matches aren't available."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you remodel kitchens and bathrooms?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We rebuild kitchens and bathrooms after water damage and also offer remodeling services."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the most common causes of water damage in the Vancouver area?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Burst and frozen pipes, water heater failures, appliance hose and supply line leaks, toilet overflows, roof leaks, crawl space flooding and storm runoff."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do pipes freeze in east Vancouver and east Portland?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cold east winds from the Columbia River Gorge can keep temperatures below freezing for days, especially in east Vancouver, Camas, Washougal and east Multnomah County."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long do water heaters last?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many tank water heaters are designed to last roughly 8 to 12 years. Check yours for rust, moisture and age."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What causes crawl space water?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Heavy rain, high groundwater, poor drainage, downspouts that empty near the foundation and plumbing leaks under the house."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can my air conditioner cause water damage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Clogged condensate lines, overflowing drain pans and failed condensate pumps can leak into ceilings, closets and floors."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I prevent frozen pipes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Keep the heat on, insulate pipes in crawl spaces and garages, disconnect hoses, cover hose bibs and open cabinet doors on exterior walls during freezes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What maintenance prevents water damage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Replace rubber washing machine hoses with braided lines, check under sinks, test sump pumps before the rainy season, clean gutters, service your HVAC condensate line and watch your water heater's age."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are leak detectors worth it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Inexpensive leak sensors near water heaters, washers and sinks can alert you early. Automatic shut-off valves can stop a leak before major damage."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I know where my main water shut-off is?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Find it before an emergency. It's often in a garage, utility closet, crawl space or at the meter box near the street."
+      }
+    }
+  ]
+}
