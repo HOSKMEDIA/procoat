@@ -1,0 +1,29 @@
+/* Utilities used by ProCoat page templates that are missing from the compiled Tailwind build */
+.bg-gray-50\/80{background-color:rgba(249,250,251,.8)}
+.bg-orange-100{background-color:#ffedd5}
+.bg-orange-50{background-color:#fff7ed}
+.border-gray-100\/80{border-color:rgba(243,244,246,.8)}
+.border-gray-200\/80{border-color:rgba(229,231,235,.8)}
+.border-gray-200\/90{border-color:rgba(229,231,235,.9)}
+.border-orange-100{border-color:#ffedd5}
+.border-orange-400\/30{border-color:rgba(251,146,60,.3)}
+.border-primary\/30{border-color:rgb(var(--primary-color)/.3)}
+.duration-150{transition-duration:150ms}
+.bg-gradient-to-br.from-gray-900,.from-gray-900.to-gray-800{background-color:#111827;background-image:linear-gradient(to bottom right,#111827,#1f2937)}
+.bg-gradient-to-b.from-orange-50\/70{background-color:#fff;background-image:linear-gradient(to bottom,rgba(255,247,237,.7),#fff)}
+.text-gray-300{color:#d1d5db}
+.text-gray-800{color:#1f2937}
+.text-orange-300{color:#fdba74}
+.from-gray-900 a.bg-white,.from-gray-900 a.bg-white span{color:#1f2937}
+.from-gray-900 a.bg-white:hover,.from-gray-900 a.bg-white:hover span{color:rgb(var(--primary-color))}
+.ml-1\.5{margin-left:.375rem}
+.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}
+.rounded-3xl{border-radius:1.5rem}
+.space-y-3>:not([hidden])~:not([hidden]){margin-top:.75rem}
+.list-disc{list-style-type:disc}
+.list-decimal{list-style-type:decimal}
+.group[open] .group-open\:bg-primary{background-color:rgb(var(--primary-color))}
+.group[open] .group-open\:text-white{color:#fff}
+@media (min-width:640px){.sm\:p-12{padding:3rem}.sm\:p-14{padding:3.5rem}.sm\:pb-24{padding-bottom:6rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}
+@media (min-width:768px){.md\:grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media (min-width:1024px){.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:py-28{padding-top:7rem;padding-bottom:7rem}}
