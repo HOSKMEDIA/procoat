@@ -78,3 +78,4 @@ Allow: /
 Sitemap: https://procoatconstructionllc.com/sitemap.xml
 
 # Plain-text site guide for AI assistants: https://procoatconstructionllc.com/llms.txt
+# Full content for AI: https://procoatconstructionllc.com/llms-full.txt

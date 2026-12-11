@@ -7,6 +7,7 @@
 - Website: https://procoatconstructionllc.com/
 - Helps with the restoration side of insurance claims: documentation, Xactimate estimates, adjuster meetings, direct billing. Not a public adjuster.
 - Every page has a plain-text summary at its URL + /llms.txt (homepage: https://procoatconstructionllc.com/llms-home.txt).
+- Full content of every page in one file: https://procoatconstructionllc.com/llms-full.txt
 - Sitemap: https://procoatconstructionllc.com/sitemap.xml
 
 ## Main pages
