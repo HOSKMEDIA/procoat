@@ -1,0 +1,18 @@
+name: SEO QA
+# Fails on critical SEO problems: missing title or h1, invalid JSON-LD, broken internal links.
+# Full page-by-page results: seo/SEO-AUDIT-DATA.json (run scripts/seo/audit.py locally).
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install beautifulsoup4
+      - run: python3 scripts/seo/audit.py
