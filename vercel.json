@@ -2,17 +2,6 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.procoatconstructionllc.com"
-        }
-      ],
-      "destination": "https://procoatconstructionllc.com/:path*",
-      "permanent": true
-    },
-    {
       "source": "/service-areas/water-damage-restoration-barberton-wa",
       "destination": "/service-areas/barberton-wa",
       "permanent": true
