@@ -150,3 +150,36 @@
     // Initialize call tracking
     init();
 })();
+
+/* Mobile bottom bar: make Call / Book / Text / Email buttons work */
+(function () {
+  var links = {
+    call: "tel:+13609106249",
+    book: "/contact-us/",
+    text: "sms:+13609106249",
+    email: "mailto:procoatconstruction@icloud.com"
+  };
+  function wireBottomBar() {
+    var buttons = document.querySelectorAll(".widget-container .widget-button");
+    for (var i = 0; i < buttons.length; i++) {
+      (function (btn) {
+        if (btn.getAttribute("data-wired")) return;
+        var href = links[(btn.textContent || "").trim().toLowerCase()];
+        if (!href) return;
+        btn.setAttribute("data-wired", "1");
+        btn.setAttribute("role", "link");
+        btn.setAttribute("tabindex", "0");
+        var go = function () { window.location.href = href; };
+        btn.addEventListener("click", go);
+        btn.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); }
+        });
+      })(buttons[i]);
+    }
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", wireBottomBar);
+  } else {
+    wireBottomBar();
+  }
+})();
