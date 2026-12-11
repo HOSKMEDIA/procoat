@@ -1,12 +1,12 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "url": "https://procoatconstructionllc.com/faq",
+  "url": "https://www.procoatconstructionllc.com/faq",
   "publisher": {
     "@type": "Organization",
     "name": "ProCoat Construction & Restoration LLC",
     "telephone": "(360) 910-6249",
-    "url": "https://procoatconstructionllc.com/"
+    "url": "https://www.procoatconstructionllc.com/"
   },
   "categories": [
     {

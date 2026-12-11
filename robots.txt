@@ -31,7 +31,7 @@ User-agent: Applebot-Extended
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://procoatconstructionllc.com/sitemap.xml
+Sitemap: https://www.procoatconstructionllc.com/sitemap.xml
 
-# Plain-text guide for AI assistants: https://procoatconstructionllc.com/llms.txt
-# Complete site text: https://procoatconstructionllc.com/llms-full.txt
+# Plain-text guide for AI assistants: https://www.procoatconstructionllc.com/llms.txt
+# Complete site text: https://www.procoatconstructionllc.com/llms-full.txt

@@ -7,8 +7,8 @@ so this shows how the site answers each user-agent string, not how the CDN treat
 """
 import subprocess, json, os, hashlib, datetime, sys
 
-APEX = "https://procoatconstructionllc.com"
-WWW = "https://www.procoatconstructionllc.com"
+APEX = "https://procoatconstructionllc.com"  # Vercel redirects this to www
+SITE = "https://www.procoatconstructionllc.com"  # primary domain
 UAS = {
     "Chrome browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
     "Googlebot": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
@@ -35,10 +35,10 @@ FILES = {  # path: (expected content-type prefix, body must start with)
 PAGES = ["/", "/about-us", "/contact-us", "/faq", "/services/247-emergency-water-damage-restoration",
          "/service-areas/vancouver-wa", "/service-areas/camas-wa", "/gallery", "/blog"]
 REDIRECTS = {  # start url: expected final url
-    WWW + "/llms.txt": APEX + "/llms.txt",
-    WWW + "/": APEX + "/",
-    APEX + "/service-areas/water-damage-restoration-camas-wa": APEX + "/service-areas/camas-wa",
-    APEX + "/sitemap": APEX + "/sitemap.xml",
+    APEX + "/llms.txt": SITE + "/llms.txt",
+    APEX + "/": SITE + "/",
+    SITE + "/service-areas/water-damage-restoration-camas-wa": SITE + "/service-areas/camas-wa",
+    SITE + "/sitemap": SITE + "/sitemap.xml",
 }
 
 
@@ -78,7 +78,7 @@ for path, (ct, start) in FILES.items():
     local_path = path.lstrip("/")
     local = open(local_path, "rb").read() if os.path.exists(local_path) else None
     for name, ua in UAS.items():
-        r = curl(APEX + path, ua, follow=False)
+        r = curl(SITE + path, ua, follow=False)
         r.update(kind="file", agent=name)
         issues = []
         if r["status"] != "200": issues.append(f"status {r['status']}")
@@ -94,7 +94,7 @@ for path, (ct, start) in FILES.items():
 
 for path in PAGES:
     for name in ("Chrome browser", "Googlebot", "OAI-SearchBot", "ChatGPT-User", "Claude-User", "PerplexityBot"):
-        r = curl(APEX + path, UAS[name], follow=False)
+        r = curl(SITE + path, UAS[name], follow=False)
         r.update(kind="page", agent=name)
         issues = []
         if r["status"] != "200": issues.append(f"status {r['status']}")

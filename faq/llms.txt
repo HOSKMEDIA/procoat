@@ -2,8 +2,8 @@
 
 > Answers to common water damage, insurance, drying, repair and prevention questions in Vancouver, WA and the Portland metro.
 
-URL: https://procoatconstructionllc.com/faq
-Machine-readable JSON: https://procoatconstructionllc.com/faq.json
+URL: https://www.procoatconstructionllc.com/faq
+Machine-readable JSON: https://www.procoatconstructionllc.com/faq.json
 Business: ProCoat Construction & Restoration LLC, 1719 SE Blairmont Dr, Vancouver, WA 98683
 Phone (24/7): (360) 910-6249
 
