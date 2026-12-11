@@ -1,6 +1,6 @@
 # AI SEO live check
 
-Run: 2026-12-11 19:45 UTC  Commit: 0a7b8b8  Checks: 150  Failures: 150
+Run: 2026-12-11 19:48 UTC  Commit: 0615633  Checks: 150  Failures: 150
 
 | Kind | URL | User-agent | Status | Content-Type | Redirects | Final URL | Bytes | Vercel cache | Issues |
 |---|---|---|---|---|---|---|---|---|---|
@@ -145,7 +145,7 @@ Run: 2026-12-11 19:45 UTC  Commit: 0a7b8b8  Checks: 150  Failures: 150
 | redirect | https://www.procoatconstructionllc.com/llms.txt | Chrome browser | 200 | text/plain; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/llms.txt | 57091 | MISS | ended at https://www.procoatconstructionllc.com/llms.txt |
 | redirect | https://www.procoatconstructionllc.com/llms.txt | GPTBot | 200 | text/plain; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/llms.txt | 57091 | HIT | ended at https://www.procoatconstructionllc.com/llms.txt |
 | redirect | https://www.procoatconstructionllc.com/llms.txt | Claude-User | 200 | text/plain; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/llms.txt | 57091 | HIT | ended at https://www.procoatconstructionllc.com/llms.txt |
-| redirect | https://www.procoatconstructionllc.com/ | Chrome browser | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/ | 268585 | MISS | ended at https://www.procoatconstructionllc.com/ |
+| redirect | https://www.procoatconstructionllc.com/ | Chrome browser | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/ | 268585 | HIT | ended at https://www.procoatconstructionllc.com/ |
 | redirect | https://www.procoatconstructionllc.com/ | GPTBot | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/ | 268585 | HIT | ended at https://www.procoatconstructionllc.com/ |
 | redirect | https://www.procoatconstructionllc.com/ | Claude-User | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/ | 268585 | HIT | ended at https://www.procoatconstructionllc.com/ |
 | redirect | https://procoatconstructionllc.com/service-areas/water-damage-restoration-camas-wa | Chrome browser | 200 | text/html; charset=utf-8 | 2 | https://www.procoatconstructionllc.com/service-areas/camas-wa | 171396 | MISS | ended at https://www.procoatconstructionllc.com/service-areas/camas-wa; 2 redirects (chain) |

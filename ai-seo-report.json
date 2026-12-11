@@ -1,6 +1,6 @@
 {
- "time": "2026-12-11 19:45 UTC",
- "commit": "0a7b8b8",
+ "time": "2026-12-11 19:48 UTC",
+ "commit": "0615633",
  "rows": [
   {
    "url": "https://procoatconstructionllc.com/llms.txt",
@@ -3164,7 +3164,7 @@
    "mitigated": "",
    "xrobots": "",
    "server": "Vercel",
-   "cache": "MISS",
+   "cache": "HIT",
    "err": "",
    "kind": "redirect",
    "agent": "Chrome browser",
