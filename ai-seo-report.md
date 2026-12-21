@@ -1,6 +1,6 @@
 # AI SEO live check
 
-Run: 2026-12-15 11:30 UTC  Commit: f4ca665  Checks: 150  Failures: 0
+Run: 2026-12-21 22:06 UTC  Commit: f4ca665  Checks: 150  Failures: 0
 
 | Kind | URL | User-agent | Status | Content-Type | Redirects | Final URL | Bytes | Vercel cache | Issues |
 |---|---|---|---|---|---|---|---|---|---|
@@ -64,7 +64,7 @@ Run: 2026-12-15 11:30 UTC  Commit: f4ca665  Checks: 150  Failures: 0
 | file | https://www.procoatconstructionllc.com/faq.json | Claude-User | 200 | application/json; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/faq.json | 45021 | HIT | OK |
 | file | https://www.procoatconstructionllc.com/faq.json | PerplexityBot | 200 | application/json; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/faq.json | 45021 | HIT | OK |
 | file | https://www.procoatconstructionllc.com/faq.json | Perplexity-User | 200 | application/json; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/faq.json | 45021 | HIT | OK |
-| file | https://www.procoatconstructionllc.com/llms-home.txt | Chrome browser | 200 | text/plain; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/llms-home.txt | 29562 | MISS | OK |
+| file | https://www.procoatconstructionllc.com/llms-home.txt | Chrome browser | 200 | text/plain; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/llms-home.txt | 29562 | HIT | OK |
 | file | https://www.procoatconstructionllc.com/llms-home.txt | Googlebot | 200 | text/plain; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/llms-home.txt | 29562 | HIT | OK |
 | file | https://www.procoatconstructionllc.com/llms-home.txt | Bingbot | 200 | text/plain; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/llms-home.txt | 29562 | HIT | OK |
 | file | https://www.procoatconstructionllc.com/llms-home.txt | Applebot | 200 | text/plain; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/llms-home.txt | 29562 | HIT | OK |
@@ -76,7 +76,7 @@ Run: 2026-12-15 11:30 UTC  Commit: f4ca665  Checks: 150  Failures: 0
 | file | https://www.procoatconstructionllc.com/llms-home.txt | Claude-User | 200 | text/plain; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/llms-home.txt | 29562 | HIT | OK |
 | file | https://www.procoatconstructionllc.com/llms-home.txt | PerplexityBot | 200 | text/plain; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/llms-home.txt | 29562 | HIT | OK |
 | file | https://www.procoatconstructionllc.com/llms-home.txt | Perplexity-User | 200 | text/plain; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/llms-home.txt | 29562 | HIT | OK |
-| file | https://www.procoatconstructionllc.com/services/water-damage-insurance-claim-assistance/llms.txt | Chrome browser | 200 | text/plain; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/services/water-damage-insurance-claim-assistance/llms.txt | 7336 | MISS | OK |
+| file | https://www.procoatconstructionllc.com/services/water-damage-insurance-claim-assistance/llms.txt | Chrome browser | 200 | text/plain; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/services/water-damage-insurance-claim-assistance/llms.txt | 7336 | HIT | OK |
 | file | https://www.procoatconstructionllc.com/services/water-damage-insurance-claim-assistance/llms.txt | Googlebot | 200 | text/plain; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/services/water-damage-insurance-claim-assistance/llms.txt | 7336 | HIT | OK |
 | file | https://www.procoatconstructionllc.com/services/water-damage-insurance-claim-assistance/llms.txt | Bingbot | 200 | text/plain; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/services/water-damage-insurance-claim-assistance/llms.txt | 7336 | HIT | OK |
 | file | https://www.procoatconstructionllc.com/services/water-damage-insurance-claim-assistance/llms.txt | Applebot | 200 | text/plain; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/services/water-damage-insurance-claim-assistance/llms.txt | 7336 | HIT | OK |
@@ -106,7 +106,7 @@ Run: 2026-12-15 11:30 UTC  Commit: f4ca665  Checks: 150  Failures: 0
 | page | https://www.procoatconstructionllc.com/contact-us | ChatGPT-User | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/contact-us | 155973 | HIT | OK |
 | page | https://www.procoatconstructionllc.com/contact-us | Claude-User | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/contact-us | 155973 | HIT | OK |
 | page | https://www.procoatconstructionllc.com/contact-us | PerplexityBot | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/contact-us | 155973 | HIT | OK |
-| page | https://www.procoatconstructionllc.com/faq | Chrome browser | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/faq | 220365 | MISS | OK |
+| page | https://www.procoatconstructionllc.com/faq | Chrome browser | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/faq | 220365 | HIT | OK |
 | page | https://www.procoatconstructionllc.com/faq | Googlebot | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/faq | 220365 | HIT | OK |
 | page | https://www.procoatconstructionllc.com/faq | OAI-SearchBot | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/faq | 220365 | HIT | OK |
 | page | https://www.procoatconstructionllc.com/faq | ChatGPT-User | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/faq | 220365 | HIT | OK |
@@ -130,13 +130,13 @@ Run: 2026-12-15 11:30 UTC  Commit: f4ca665  Checks: 150  Failures: 0
 | page | https://www.procoatconstructionllc.com/service-areas/camas-wa | ChatGPT-User | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/service-areas/camas-wa | 173563 | HIT | OK |
 | page | https://www.procoatconstructionllc.com/service-areas/camas-wa | Claude-User | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/service-areas/camas-wa | 173563 | HIT | OK |
 | page | https://www.procoatconstructionllc.com/service-areas/camas-wa | PerplexityBot | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/service-areas/camas-wa | 173563 | HIT | OK |
-| page | https://www.procoatconstructionllc.com/gallery | Chrome browser | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/gallery | 137993 | MISS | OK |
+| page | https://www.procoatconstructionllc.com/gallery | Chrome browser | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/gallery | 137993 | HIT | OK |
 | page | https://www.procoatconstructionllc.com/gallery | Googlebot | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/gallery | 137993 | HIT | OK |
 | page | https://www.procoatconstructionllc.com/gallery | OAI-SearchBot | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/gallery | 137993 | HIT | OK |
 | page | https://www.procoatconstructionllc.com/gallery | ChatGPT-User | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/gallery | 137993 | HIT | OK |
 | page | https://www.procoatconstructionllc.com/gallery | Claude-User | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/gallery | 137993 | HIT | OK |
 | page | https://www.procoatconstructionllc.com/gallery | PerplexityBot | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/gallery | 137993 | HIT | OK |
-| page | https://www.procoatconstructionllc.com/blog | Chrome browser | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/blog | 246491 | MISS | OK |
+| page | https://www.procoatconstructionllc.com/blog | Chrome browser | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/blog | 246491 | HIT | OK |
 | page | https://www.procoatconstructionllc.com/blog | Googlebot | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/blog | 246491 | HIT | OK |
 | page | https://www.procoatconstructionllc.com/blog | OAI-SearchBot | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/blog | 246491 | HIT | OK |
 | page | https://www.procoatconstructionllc.com/blog | ChatGPT-User | 200 | text/html; charset=utf-8 | 0 | https://www.procoatconstructionllc.com/blog | 246491 | HIT | OK |
