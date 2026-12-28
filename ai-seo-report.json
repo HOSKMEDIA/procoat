@@ -1,5 +1,5 @@
 {
- "time": "2026-12-21 22:06 UTC",
+ "time": "2026-12-28 23:50 UTC",
  "commit": "f4ca665",
  "rows": [
   {
@@ -1094,7 +1094,7 @@
    "mitigated": "",
    "xrobots": "",
    "server": "Vercel",
-   "cache": "HIT",
+   "cache": "MISS",
    "err": "",
    "kind": "file",
    "agent": "Chrome browser",
@@ -1310,7 +1310,7 @@
    "mitigated": "",
    "xrobots": "",
    "server": "Vercel",
-   "cache": "HIT",
+   "cache": "MISS",
    "err": "",
    "kind": "file",
    "agent": "Chrome browser",
@@ -2066,7 +2066,7 @@
    "mitigated": "",
    "xrobots": "",
    "server": "Vercel",
-   "cache": "HIT",
+   "cache": "MISS",
    "err": "",
    "kind": "page",
    "agent": "Chrome browser",
@@ -2174,7 +2174,7 @@
    "mitigated": "",
    "xrobots": "",
    "server": "Vercel",
-   "cache": "HIT",
+   "cache": "MISS",
    "err": "",
    "kind": "page",
    "agent": "Chrome browser",
